@@ -1,7 +1,7 @@
 "use client";
 
 import { useId, type ReactNode } from "react";
-import { motion } from "framer-motion";
+import { motion } from "motion/react";
 
 type Props = {
   /** Short phrase set around the circle. Repeated to close the ring. */

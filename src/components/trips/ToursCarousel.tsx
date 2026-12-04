@@ -1,6 +1,6 @@
 "use client";
 import { useState, type KeyboardEvent } from "react";
-import { AnimatePresence, motion, type PanInfo } from "framer-motion";
+import { AnimatePresence, motion, type PanInfo } from "motion/react";
 import { FaArrowLeft, FaArrowRight } from "react-icons/fa6";
 import { LuMapPin } from "react-icons/lu";
 import { tours as copy } from "./content";
