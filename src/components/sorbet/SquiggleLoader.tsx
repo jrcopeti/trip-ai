@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion } from "motion/react";
 
 /**
  * The app's loading mark, wherever something is being waited on, in the

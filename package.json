@@ -26,7 +26,7 @@
     "@tanstack/react-query-devtools": "^5.108.4",
     "clsx": "^2.1.1",
     "dayjs": "^1.11.23",
-    "framer-motion": "^14.14.0",
+    "motion": "^14.14.0",
     "next": "^16.4.6",
     "plaiceholder": "^3.0.0",
     "react": "^19.3.1",

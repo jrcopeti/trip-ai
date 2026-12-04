@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { AnimatePresence, motion, type Variants } from "framer-motion";
+import { AnimatePresence, motion, type Variants } from "motion/react";
 import { TbBackpack } from "react-icons/tb";
 
 import SquiggleLoader from "@/components/sorbet/SquiggleLoader";

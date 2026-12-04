@@ -1,5 +1,5 @@
 "use client";
-import { motion } from "framer-motion";
+import { motion } from "motion/react";
 import { useFormSteps } from "@/hooks/useFormData";
 import FormTitle from "./FormTitle";
 
